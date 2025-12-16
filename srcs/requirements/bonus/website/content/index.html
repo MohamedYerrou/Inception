@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myerrou's Infrastructure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <h1>Inception Infrastructure</h1>
+            <p>Built by myerrou</p>
+        </header>
+
+        <main>
+            <section class="info">
+                <h2>About This Project</h2>
+                <p>This is my Docker infrastructure running 8 containers. Each service is isolated, 
+                   secured, and communicating through a private network. All built from scratch 
+                   using custom Dockerfiles and docker-compose.</p>
+            </section>
+
+            <section class="services">
+                <h2>Running Services</h2>
+                
+                <div class="service">
+                    <div class="service-header">
+                        <h3>WordPress</h3>
+                        <span class="badge green">Running</span>
+                    </div>
+                    <p>Main content management system with PHP-FPM 7.4</p>
+                    <a href="https://myerrou.42.fr" class="link">Visit Site →</a>
+                </div>
+
+                <div class="service">
+                    <div class="service-header">
+                        <h3>Adminer</h3>
+                        <span class="badge green">Running</span>
+                    </div>
+                    <p>Database management interface (lightweight phpMyAdmin alternative)</p>
+                    <a href="https://myerrou.42.fr/adminer/" class="link">Open Adminer →</a>
+                </div>
+
+                <div class="service">
+                    <div class="service-header">
+                        <h3>Portainer</h3>
+                        <span class="badge green">Running</span>
+                    </div>
+                    <p>Docker container management UI</p>
+                    <a href="https://myerrou.42.fr:9443" class="link">Manage Containers →</a>
+                </div>
+
+                <div class="service">">
+                        <h3>Static Website</h3>
+                        <span class="badge blue">You're Here</span>
+                    </div>
+                    <p>Simple static site served on port 8080</p>
+                    <span class="link inactive">Current Page</span>
+                </div>
+
+                <div class="service">
+                    <div class="service-header">
+                        <h3>MariaDB</h3>
+                        <span class="badge green">Running</span>
+                    </div>
+                    <p>Database server (internal only, port 3306)</p>
+                    <span class="link inactive">Not accessible from browser</span>
+                </div>
+
+                <div class="service">
+                    <div class="service-header">
+                        <h3>Redis</h3>
+                        <span class="badge green">Running</span>
+                    </div>
+                    <p>Cache server for WordPress (internal, port 6379)</p>
+                    <span class="link inactive">Not accessible from browser</span>
+                </div>
+
+                <div class="service">
+                    <div class="service-header">
+                        <h3>FTP Server</h3>
+                        <span class="badge green">Running</span>
+                    </div>
+                    <p>File transfer on port 21 (use FTP client)</p>
+                    <code>ftp myerrou.42.fr</code>
+                </div>
+
+                <div class="service">
+                    <div class="service-header">
+                        <h3>NGINX</h3>
+                        <span class="badge green">Running</span>
+                    </div>
+                    <p>Reverse proxy & TLS termination (port 443)</p>
+                    <span class="link inactive">Backend service</span>
+                </div>
+            </section>
+
+            <section class="tech">
+                <h2>Tech Stack</h2>
+                <div class="tech-list">
+                    <span class="tech-item">Debian 11</span>
+                    <span class="tech-item">Docker</span>
+                    <span class="tech-item">NGINX</span>
+                    <span class="tech-item">WordPress</span>
+                    <span class="tech-item">PHP-FPM</span>
+                    <span class="tech-item">MariaDB</span>
+                    <span class="tech-item">Redis</span>
+                    <span class="tech-item">TLS 1.2/1.3</span>
+                </div>
+            </section>
+
+            <section class="stats">
+                <h2>Quick Stats</h2>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <strong>8</strong>
+                        <span>Containers</span>
+                    </div>
+                    <div class="stat-box">
+                        <strong>125</strong>
+                        <span>Points</span>
+                    </div>
+                    <div class="stat-box">
+                        <strong>3</strong>
+                        <span>Mandatory</span>
+                    </div>
+                    <div class="stat-box">
+                        <strong>5</strong>
+                        <span>Bonus</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>myerrou @ 42 School | December 2024</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

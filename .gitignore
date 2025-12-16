@@ -1,0 +1,23 @@
+# Environment variables (contains passwords)
+srcs/.env
+
+# Data directories
+/home/*/data/
+data/
+
+# Optional documentation (uncomment if you don't want to push these)
+# USER_DOC.md
+# DEV_DOC.md
+# CORRECTOR_README.md
+# EVALUATION.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
